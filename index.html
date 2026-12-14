@@ -218,6 +218,50 @@
                   </td>
                 </tr>
 
+                <!-- Slotlight Paper -->
+                <tr onmouseout="slotlight_stop()" onmouseover="slotlight_start()">
+                  <td style="padding:20px;width:25%;vertical-align:middle">
+                    <div class="one">
+                      <div class="two" id='slotlight_image'>
+                        <video width=100% height=100% muted autoplay loop>
+                          <source src="images/slotlight.mp4" type="video/mp4">
+                          Your browser does not support the video tag.
+                        </video>
+                      </div>
+                      <img src='images/slotlight.jpg' width="160">
+                    </div>
+                    <script type="text/javascript">
+                      function slotlight_start() {
+                        document.getElementById('slotlight_image').style.opacity = "1";
+                      }
+                      function slotlight_stop() {
+                        document.getElementById('slotlight_image').style.opacity = "0";
+                      }
+                      slotlight_stop()
+                    </script>
+                  </td>
+                  <td style="padding:20px;width:75%;vertical-align:middle">
+                    <a href="https://scottzhiyuangao.com/project/slotlight/">
+                      <span class="papertitle">Slotlight: Binding Instructions to Object Slots in Video Generation</span>
+                    </a>
+                    <br>
+                    <a href="https://scottzhiyuangao.com/">Zhiyuan Gao</a>,
+                    <strong>Ting-Hsuan Chen</strong>,
+                    <a href="https://zixunh.github.io/">Zixun Huang</a>,
+                    <a href="https://scholar.google.com/citations?user=cL4bNBwAAAAJ&hl=zh-TW">Xinyu Huang</a>,
+                    <a href="https://henryzhangzhy.github.io/">Hengyuan Zhang</a>,
+                    <a href="https://choyingw.github.io/">Cho-Ying Wu</a>,
+                    <a href="https://www.liu-ren.com/">Liu Ren</a>,
+                    <br>
+                    <em>under review</em><img src="images/fire-joypixels.gif" width="20" height="20" style="opacity: 0;">
+                    <br>
+                    <a href="https://scottzhiyuangao.com/project/slotlight/">project page</a>
+                    <p style="margin: 10px 0;">
+                    </p>
+                    Slotlight makes video generation models move the object an instruction names, not a visually similar one. It encodes the first frame into object slots, predicts how they evolve under the instruction, and renders the video from them.
+                  </td>
+                </tr>
+
                 <!-- PwP Paper -->
                 <tr onmouseout="pwp_stop()" onmouseover="pwp_start()" bgcolor="#ffffd0">
                   <td style="padding:20px;width:25%;vertical-align:middle">
@@ -267,7 +311,7 @@
                 </tr>
 
                 <!-- CoLM Paper -->
-                <tr onmouseout="colm_stop()" onmouseover="colm_start()" bgcolor="#ffffd0">
+                <tr onmouseout="colm_stop()" onmouseover="colm_start()">
                   <td style="padding:20px;width:25%;vertical-align:middle">
                     <div class="one">
                       <div class="two" id='colm_image'>
