@@ -87,7 +87,7 @@
                         <tbody>
                           <tr>
                             <th scope="row">Dec, 2026</th>
-                            <td>Our paper <a href="https://anonymous.4open.science/w/CoLM-website/">CoLM</a> has been accepted by ICLR 2027🥳</td>
+                            <td>Our paper <a href="https://colm-humanoid.github.io/">CoLM</a> has been accepted by ICLR 2027🥳</td>
                           </tr>
                           <tr><td colspan="2" style="padding: 10px 0;"></td></tr>
                           <tr>
@@ -223,6 +223,56 @@
                   </td>
                 </tr>
 
+                <!-- WBC-Agent Paper -->
+                <tr onmouseout="wbc_agent_stop()" onmouseover="wbc_agent_start()">
+                  <td style="padding:20px;width:25%;vertical-align:middle">
+                    <div class="one">
+                      <div class="two" id='wbc_agent_image'>
+                        <video width=100% height=100% muted autoplay loop>
+                          <source src="images/wbc_agent.mp4" type="video/mp4">
+                          Your browser does not support the video tag.
+                        </video>
+                      </div>
+                      <img src='images/wbc_agent.jpg' width="160">
+                    </div>
+                    <script type="text/javascript">
+                      function wbc_agent_start() {
+                        document.getElementById('wbc_agent_image').style.opacity = "1";
+                      }
+                      function wbc_agent_stop() {
+                        document.getElementById('wbc_agent_image').style.opacity = "0";
+                      }
+                      wbc_agent_stop()
+                    </script>
+                  </td>
+                  <td style="padding:20px;width:75%;vertical-align:middle">
+                    <a href="https://wbc-agent.github.io/">
+                      <span class="papertitle">WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control</span>
+                    </a>
+                    <br>
+                    <a href="https://sihengz02.github.io/">Siheng Zhao*</a>,
+                    <a href="https://toannguyen1904.github.io/">Toan Nguyen*</a>,
+                    <strong>Ting-Hsuan Chen</strong>,
+                    <a href="https://www.linkedin.com/in/louisonlu/">Louison Lu</a>,
+                    <a href="https://danielseita.github.io/">Daniel Seita<sup>†</sup></a>,
+                    <a href="https://yuewang.xyz/">Yue Wang<sup>†</sup></a>,
+                    <br>
+                    <em>arXiv</em>, 2026 <img src="images/fire-joypixels.gif" width="20" height="20" style="opacity: 0;">
+                    <span style="color: gray; font-size: 0.9em; margin-left: 8px;">
+                      *: Equal contribution &nbsp; †: Equal advising
+                    </span>
+                    <br>
+                    <a href="https://wbc-agent.github.io/">project page</a>
+                    /
+                    <a href="https://arxiv.org/abs/2612.32725">arXiv</a>
+                    /
+                    <a href="https://github.com/sihengz02/WBC-Agent">code</a>
+                    <p style="margin: 10px 0;">
+                    </p>
+                    WBC-Agent lets LLM agents teach a humanoid whole-body skills on their own. An Exploration Agent proposes new tasks, a Skill Development Agent writes and refines skill programs in simulation for a promptable whole-body policy, and a Grounding Agent adapts them to run on the real robot from its own perception.
+                  </td>
+                </tr>
+
                 <!-- Slotlight Paper -->
                 <tr onmouseout="slotlight_stop()" onmouseover="slotlight_start()">
                   <td style="padding:20px;width:25%;vertical-align:middle">
@@ -338,21 +388,25 @@
                     </script>
                   </td>
                   <td style="padding:20px;width:75%;vertical-align:middle">
-                    <a href="https://anonymous.4open.science/w/CoLM-website/">
-                      <span class="papertitle">CoLM: Controllable Text-Driven Humanoid Loco-Manipulation Generation</span>
+                    <a href="https://colm-humanoid.github.io/">
+                      <span class="papertitle">CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation</span>
                     </a>
                     <br>
                     <a href="https://hanjiang.site/">Han Jiang*</a>,
-                    <a href="https://sihengz02.github.io/">Siheng Zhao*</a>,
+                    <a href="https://sihengz02.github.io/">Siheng Zhao*<sup>‡</sup></a>,
                     <strong>Ting-Hsuan Chen</strong>,
-                    <a href="https://yuewang.xyz/">Yue Wang</a>,
+                    <a href="https://yuewang.xyz/">Yue Wang<sup>†</sup></a>,
                     <br>
                     <em>ICLR, 2027</em><img src="images/fire-joypixels.gif" width="20" height="20">
                     <span style="color: gray; font-size: 0.9em; margin-left: 8px;">
-                      *: Equal contribution
+                      *: Equal contribution &nbsp; †: Corresponding author &nbsp; ‡: Project lead
                     </span>
                     <br>
-                    <a href="https://anonymous.4open.science/w/CoLM-website/">project page</a>
+                    <a href="https://colm-humanoid.github.io/">project page</a>
+                    /
+                    <a href="https://arxiv.org/abs/2612.35354">arXiv</a>
+                    /
+                    <a href="https://github.com/CoLM-Humanoid/CoLM">code</a>
                     <p style="margin: 10px 0;">
                     </p>
                     CoLM generates humanoid loco-manipulation from language and explicit object-level spatial constraints, jointly producing humanoid and object motion with control ranging from a target object pose to a full trajectory. An interaction field shared across generation and execution keeps contacts consistent, and the generated motions are executed on a real Unitree G1 humanoid.
